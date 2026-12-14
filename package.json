@@ -6,9 +6,6 @@
   "scripts": {
     "dev": "pnpm --filter @aisdkpro/web dev",
     "dev:docs": "pnpm --filter @aisdkpro/docs dev",
-    "build": "turbo run build",
-    "typecheck": "turbo run typecheck",
-    "check": "pnpm typecheck",
     "test": "vitest run",
     "start": "pnpm --filter @aisdkpro/web start",
     "agent:smoke": "pnpm --filter @aisdkpro/web agent:smoke"
